@@ -34,9 +34,11 @@ export default function Navbar({
           className="group flex items-center gap-3 text-left focus:outline-none"
           id="navbar-brand-button"
         >
-          <div className="flex h-9 w-9 items-center justify-center rounded-sm bg-blue-600 font-bold text-lg text-white shadow-sm transition group-hover:bg-blue-500">
-            S
-          </div>
+          <img
+            src="/assets/final.png"
+            alt="SNIST Guide Logo"
+            className="h-9 w-auto shrink-0 rounded-sm object-contain"
+          />
           <div>
             <span className="font-display block text-lg font-bold tracking-tight text-white">
               SNIST <span className="text-blue-400 uppercase font-bold">Guide</span>

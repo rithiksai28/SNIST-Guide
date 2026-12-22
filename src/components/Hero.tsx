@@ -12,14 +12,8 @@ export default function Hero({ onExploreClick }: HeroProps) {
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl text-center">
-          {/* Subtle student platform pill */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-3.5 py-1 text-[10px] font-bold text-blue-600 tracking-[0.2em] uppercase">
-            <span className="flex h-2 w-2 rounded-full bg-blue-600 animate-pulse" />
-            <span>Independent Academic Resource Dashboard</span>
-          </div>
-
           {/* Large Subtitle / Platform Name */}
-          <p className="font-display mt-4 text-xs font-bold tracking-[0.25em] text-slate-500 sm:text-sm uppercase">
+          <p className="font-display text-xs font-bold tracking-[0.25em] text-slate-500 sm:text-sm uppercase">
             SNIST GUIDE
           </p>
 
