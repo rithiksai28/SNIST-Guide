@@ -35,7 +35,7 @@ export default function Navbar({
           id="navbar-brand-button"
         >
           <img
-            src="/assets/final.png"
+            src="/assets/final1.png"
             alt="SNIST Guide Logo"
             className="h-9 w-auto shrink-0 rounded-sm object-contain"
           />
